@@ -1,0 +1,6 @@
+{
+  "name": "Stolarija",
+  "description": "Terenska aplikacija za mjerenje i izradu radnih naloga za PVC i ALU stolariju s lokalnom pohranom i A4 PDF ispisom.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

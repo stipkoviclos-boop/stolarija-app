@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">Stolarija</string>
+    <string name="app_subtitle">Radni nalozi • PVC &amp; ALU</string>
+    <string name="offline_saved">Spremljeno lokalno</string>
+    <string name="tab_nalog">Nalog</string>
+    <string name="tab_pozicije">Pozicije</string>
+    <string name="tab_pdf">A4 / PDF</string>
+    <string name="new_order">Novi nalog</string>
+    <string name="order_archive">Arhiva naloga</string>
+    <string name="add_position">Dodaj poziciju</string>
+    <string name="edit_position">Uredi poziciju</string>
+    <string name="export_pdf_print">Izradi PDF / Ispiši radni nalog</string>
+    <string name="share_pdf">Podijeli PDF</string>
+    <string name="print_or_save">Ispiši / Spremi PDF</string>
+    <string name="delete">Obriši</string>
+    <string name="edit">Uredi</string>
+    <string name="cancel">Odustani</string>
+    <string name="save">Spremi</string>
+    <string name="confirm">Potvrdi</string>
+    <string name="close">Zatvori</string>
+</resources>

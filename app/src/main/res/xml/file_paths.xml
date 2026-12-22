@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <files-path
+        name="opening_photos"
+        path="opening_photos/" />
+    <cache-path
+        name="pdf_exports"
+        path="pdf_exports/" />
+    <cache-path
+        name="camera_temp"
+        path="camera_temp/" />
+</paths>
